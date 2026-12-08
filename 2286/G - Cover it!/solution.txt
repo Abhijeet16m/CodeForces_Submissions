@@ -1,0 +1,51 @@
+fun solution(adj: Array<MutableList<Int>>, v: Int, e: Int): MutableList<Int>{
+    var color = IntArray(v) {0};
+    var q = ArrayDeque<Int>();
+    color[0] = 1;
+    q.addLast(0);
+ 
+    while(q.isNotEmpty()){
+        val temp = q.removeFirst();
+        
+        for(child in adj[temp]){
+            if(color[child] == 0){
+                color[child] = -1*color[temp];
+                q.addLast(child);
+            }
+        }
+    }
+    var group1 = mutableListOf<Int>();
+    var group2 = mutableListOf<Int>();
+    for(i in 0 until v){
+        if(color[i] == 1){
+            group1.add(i+1);
+        }
+        else{
+            group2.add(i+1);
+        }
+    }
+    if(group1.size <= group2.size){
+        return group1;
+    }
+    return group2;
+}
+ 
+fun main(){
+    var t = readln().trim().toInt();
+    while(t > 0){
+        t--;
+        var (v, e) = readln().trim().split(" ").map { it.toInt() };
+        var adj = Array(v) {mutableListOf<Int>()};
+        for(i in 0 until e){
+            var (a, b) = readln().trim().split(" ").map {it.toInt()};
+            adj[a-1].add(b-1);
+            adj[b-1].add(a-1);
+        }
+        var res = solution(adj, v, e);
+        println(res.size);
+        for(x in res){
+            print(x);
+            print(" ");
+        }
+    }
+}
