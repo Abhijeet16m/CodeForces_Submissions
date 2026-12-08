@@ -1,0 +1,56 @@
+fun isValid(k: Int, i: Int, x: Int, target: Int): Boolean{
+    var temp = k-i;
+    var t2 = temp*x + ((temp*(temp-1))/2);
+    return t2 <= target;
+}
+ 
+fun start(n: Double, k: Double): Int {
+    val res = (n/k) - (k/2) + 0.5;
+    return res.toInt();
+ 
+}
+fun generatePlan(target: Int, k: Int, i: Int, start: Int, end: Int, v: MutableList<Int>): Boolean{
+    if(i == k-1){
+        if(target <= end && target >= start){
+            v[i] = target;
+            return true;
+        }
+        return false;
+    }
+    var low = start;
+    var high = end;
+    var upper = -1;
+    while(low <= high){
+        val mid = low + (high-low)/2;
+        if(isValid(k, i, mid, target)){
+            low = mid+1;
+            upper = mid;
+        }
+        else{
+            high = mid-1;
+        }
+    }
+    if(upper == -1) return false;
+    v[i] = upper;
+    return generatePlan(target-v[i], k, i+1, v[i]+1, 2*v[i], v);
+}
+ 
+fun main(){
+    var (target, k) = readln().trim().split(" ").map {it.toInt()};
+    var v = MutableList(k) {0};
+ 
+    var s = start(1.0*target, 1.0*k);
+    var res = generatePlan(target, k, 0, s, s, v);
+ 
+ 
+    if(res){
+        println("YES");
+        for(x in v){
+            print("$x ");
+        }
+        println();
+    }
+    else{
+        println("NO");
+    }
+}
