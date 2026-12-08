@@ -1,0 +1,22 @@
+fun main(){
+    var t = readLine()!!.toInt()
+    while(t > 0){
+        t--;
+        val s = readLine()!!
+        val arr = s.toCharArray()
+        arr.sort()
+        var res = false
+        for(i in 1 until arr.size){
+            if(arr[i]-arr[i-1] != 1){
+                res = true;
+                break;
+            }
+        }
+        if(res == true){
+            println("NO");
+        }
+        else{
+            println("YES");
+        }
+    }
+}
