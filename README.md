@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 12 |
+| 10 | 12 |
 
 ---
 
@@ -14,14 +14,14 @@
 
 - [binary search](#binary-search) (3)
 - [brute force](#brute-force) (1)
-- [constructive algorithms](#constructive-algorithms) (1)
+- [constructive algorithms](#constructive-algorithms) (2)
 - [data structures](#data-structures) (3)
 - [dp](#dp) (1)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (4)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (5)
-- [math](#math) (2)
+- [math](#math) (3)
 - [sortings](#sortings) (2)
 - [strings](#strings) (2)
 
@@ -46,6 +46,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 443A | [Anton and Letters](https://codeforces.com/contest/443/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/443/A%20-%20Anton%20and%20Letters/solution.cpp) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ### data structures
 
@@ -98,6 +99,7 @@
 |---|---------|------------|----------|
 | 1462C | [Unique Number](https://codeforces.com/contest/1462/problem/C) | 900 | [C++17 (GCC 7-32)](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/1462/C%20-%20Unique%20Number/solution.cpp) |
 | 1850E | [Cardboard for Pictures](https://codeforces.com/contest/1850/problem/E) | 1100 | [C++17 (GCC 7-32)](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/1850/E%20-%20Cardboard%20for%20Pictures/solution.cpp) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ### sortings
 
