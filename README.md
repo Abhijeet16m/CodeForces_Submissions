@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 40 | 17 |
+| 41 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (8)
+- [Uncategorized](#uncategorized) (9)
 - [binary search](#binary-search) (9)
 - [brute force](#brute-force) (7)
 - [constructive algorithms](#constructive-algorithms) (2)
@@ -44,6 +44,7 @@
 | 2286F | [Polycarp's New Job](https://codeforces.com/contest/2286/problem/F) | Unrated | [Kotlin 2.2](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/2286/F%20-%20Polycarp's%20New%20Job/solution.txt) |
 | 2286G | [Cover it!](https://codeforces.com/contest/2286/problem/G) | Unrated | [Kotlin 2.2](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/2286/G%20-%20Cover%20it!/solution.txt) |
 | 2286H | [N Problems During K Days](https://codeforces.com/contest/2286/problem/H) | Unrated | [Kotlin 2.2](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/2286/H%20-%20N%20Problems%20During%20K%20Days/solution.txt) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/Abhijeet16m/CodeForces_Submissions/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 
 ### binary search
 
